@@ -2,7 +2,7 @@
 
 **Senior Security & Infrastructure Consultant** — Greater Toronto Area, Ontario, Canada
 
-[Portfolio & Advisory (andrew.paolucci.ca)](https://andrew.paolucci.ca/) • [Paolucci Hub (paolucci.ca)](https://paolucci.ca/) • [GUAP Open-Source Suite (guap.ca)](https://guap.ca/) • PGP [0xC82DD658FDA61CF1](https://andrew.paolucci.ca/pgp_key.asc)
+[Portfolio & Advisory (andrew.paolucci.ca)](https://andrew.paolucci.ca/) • [Paolucci Hub (paolucci.ca)](https://paolucci.ca/) • [GUAP Platform (guap.ca)](https://guap.ca/) • PGP [0xC82DD658FDA61CF1](https://andrew.paolucci.ca/pgp_key.asc)
 
 ---
 
@@ -10,17 +10,42 @@
 
 - **POSIX & Zero-Trust Infrastructure:** Linux/BSD hardening, segmented VPN meshes, high-availability VoIP/telecom, and cloud/edge architecture (AWS & Cloudflare).
 - **Healthcare IT & Ontario PHIPA Readiness:** Threat Risk Assessments, O. Reg. 329/04 ESP readiness, and NIST SP 800-88 sanitization governance.
-- **Forensic & Migration Engineering:** Memory-safe Rust binary parsers, native Win32 / Iced desktop GUIs, and stdio Model Context Protocol (MCP) servers.
+- **Forensic, Systems & AI-Tooling Engineering:** Memory-safe Rust binary parsers, read-only Windows/browser/Android DFIR workstations, native Win32 (`winsafe`) & Iced desktop GUIs, and policy-gated stdio Model Context Protocol (MCP) servers.
 
-### Open-Source Projects
+---
+
+### Open-Source Software & Platforms
+
+> **Development Status Notice:** All open-source software and platforms listed below are **experimental, unstable, and under active development**. Interfaces, CLI flags, MCP schemas, and binary formats may change without notice—review source code, test in isolated environments, and do not rely on them as production-hardened releases without independent validation.
+
+#### Flagship Platform & Shared Infrastructure ([`guap.ca`](https://guap.ca/))
 
 | Project | Language | Overview | Portal |
 | :--- | :---: | :--- | :--- |
-| [`android2rust`](https://github.com/adpaolucci/android2rust) | `Rust` | Native Win32 (WinSafe) & cross-platform Iced GUI wrapper, ADB/Fastboot orchestrator, offline Android forensic inspector, CLI, and MCP server. | [android2rust.guap.ca](https://android2rust.guap.ca/) |
-| [`robocopy2rust`](https://github.com/adpaolucci/robocopy2rust) | `Rust` | Native Win32 (WinSafe) & cross-platform Iced GUI wrapper, job orchestrator, live runner, offline auditor, CLI, and MCP server for Microsoft Robocopy. | [robocopy2rust.guap.ca](https://robocopy2rust.guap.ca/) |
-| [`chrome2rust`](https://github.com/adpaolucci/chrome2rust) | `Rust` | Pure-Rust Google Chrome cache inspector, read-only User Data forensic workstation, CLI, and 8-tool stdio MCP server. | [chrome2rust.guap.ca](https://chrome2rust.guap.ca/) |
-| [`mail2rust`](https://github.com/adpaolucci/mail2rust) | `Rust` | Memory-safe email & mailbox migration suite across MBOX, Thunderbird, Maildir, Apple Mail, Outlook MSG/OLM/PST, and EML with zero-copy MIME parsing, SHA-256 forensic auditing, and incremental delta sync. | [mail2rust.guap.ca](https://mail2rust.guap.ca/) |
-| [`mail2mail`](https://github.com/adpaolucci/mail2mail) | `Python` | Universal offline email & mailbox converter across MBOX, EML, PST, MSG, OLM, Maildir, Apple Mail, and Takeout archives with RFC compliance, folder hierarchy preservation, and resumable batch processing. | [mail2mail.guap.ca](https://mail2mail.guap.ca/) |
+| [`guap`](https://github.com/adpaolucci/guap) | `Rust` | Flagship single-machine offline AI & IT administration appliance federating all 10 GUAP domain suites (326 MCP tools) with deterministic runbooks, loopback-only local LLM routing, human Approval Cards, and dual Win32/Iced consoles. | [guap.ca/guap](https://guap.ca/guap/) |
+| [`guap-kit`](https://github.com/adpaolucci/guap-kit) | `Rust` | Shared GUAP toolkit: tabular query & diff engine (`guap-table`), 7-format CWE-1236-safe forensic export & Merkle custody (`guap-export`), native Win32/Iced grids, and policy-gated MCP server (`guap-mcp`). | [guap.ca](https://guap.ca/) |
+| [`guap-e2e`](https://github.com/adpaolucci/guap-e2e) | `Rust` | Unified 4-tier opaque-box E2E test harness, synthetic binary fixtures, and automated R4 clean-room compliance scanner for the GUAP Rust suites. | [guap.ca](https://guap.ca/) |
+
+#### GUAP Domain Suites (10)
+
+| Project | Language | Overview | Portal |
+| :--- | :---: | :--- | :--- |
+| [`mail2rust`](https://github.com/adpaolucci/mail2rust) | `Rust` | Pure-Rust `[MS-PST]` & email migration suite across MBOX, Thunderbird, Maildir, Apple Mail, Outlook MSG/OLM/PST, IMAP/JMAP, and EML with zero-copy MIME parsing, SHA-256/Merkle auditing, dual GUIs, and a 15-tool stdio MCP server. | [guap.ca/mail2rust](https://guap.ca/mail2rust/) |
+| [`mail2mail`](https://github.com/adpaolucci/mail2mail) | `Python` | Universal offline email & mailbox converter across MBOX, EML, PST, MSG, OLM, Maildir, Apple Mail, JMAP, and Takeout archives with RFC compliance, SHA-256 manifests, and a 5-tool MCP server. | [guap.ca/mail2mail](https://guap.ca/mail2mail/) |
+| [`chrome2rust`](https://github.com/adpaolucci/chrome2rust) | `Rust` | Pure-Rust multi-browser (Chromium, Firefox, Opera, Safari) cache & profile forensic workstation, EXIF/video media carver, dual Win32/Iced GUI, CLI, and 29-tool read-only stdio MCP server. | [guap.ca/chrome2rust](https://guap.ca/chrome2rust/) |
+| [`robocopy2rust`](https://github.com/adpaolucci/robocopy2rust) | `Rust` | Native Win32 (`winsafe`) & cross-platform Iced GUI wrapper, bidirectional `.rcj`/CLI job orchestrator, `/L` dry-run guardrails, offline auditor, and 9-tool stdio MCP server for Microsoft Robocopy. | [guap.ca/robocopy2rust](https://guap.ca/robocopy2rust/) |
+| [`android2rust`](https://github.com/adpaolucci/android2rust) | `Rust` | Native Win32 & Iced ADB/Fastboot orchestrator, offline `.apk`/`.ab`/ABX/SQLite Android forensic inspector, WPD/MTP search, CLI, and 13-tool stdio MCP server. | [guap.ca/android2rust](https://guap.ca/android2rust/) |
+| [`forensics2rust`](https://github.com/adpaolucci/forensics2rust) | `Rust` | Strictly read-only 45-tool Windows DFIR suite covering EVTX BinXML, offline Registry hives, SRUM/ESE databases, Prefetch/JumpLists/ShellBags/VSS artifacts, crash dumps, and security posture, with dual GUIs and 45 read-only MCP tools. | [guap.ca/forensics2rust](https://guap.ca/forensics2rust/) |
+| [`winctl2rust`](https://github.com/adpaolucci/winctl2rust) | `Rust` | Non-hooking 22-tool Windows automation suite across command scripting, CoreAudio control, CCD/DDC-CI/EDID display management, and desktop/HWND/clipboard inspection, with dual GUIs and 40 policy-gated MCP endpoints. | [guap.ca/winctl2rust](https://guap.ca/winctl2rust/) |
+| [`net2rust`](https://github.com/adpaolucci/net2rust) | `Rust` | Credential-free 55-tool network diagnostics & zero-driver NDIS ETW/PCAP packet analysis suite covering sockets, routes, LAN/SMB discovery, offline OSINT, and redacted Wi-Fi/BLE telemetry, with 68 policy-gated MCP endpoints. | [guap.ca/net2rust](https://guap.ca/net2rust/) |
+| [`sys2rust`](https://github.com/adpaolucci/sys2rust) | `Rust` | 48-tool systems & binary inspection suite covering processes, handles, SCM/drivers, SMBIOS/ACPI firmware, startup/ShellEx/privacy audits, and pure-Rust PE32/PE32+/.NET analysis, with 70 policy-gated MCP endpoints. | [guap.ca/sys2rust](https://guap.ca/sys2rust/) |
+| [`fs2rust`](https://github.com/adpaolucci/fs2rust) | `Rust` | 24-tool storage & structured data suite covering wildcard/regex search, multi-algorithm hashing, NTFS `$UsnJrnl`/ADS/SMART telemetry, and CSV/EXIF/HTML/vCard tools, with 32 policy-gated MCP endpoints. | [guap.ca/fs2rust](https://guap.ca/fs2rust/) |
+
+#### Cloud & Edge Security Tooling
+
+| Project | Language | Overview | Repository |
+| :--- | :---: | :--- | :--- |
+| [`cloudflare-edge-hardening`](https://github.com/adpaolucci/cloudflare-edge-hardening) | `Python` | Zero-dependency Cloudflare Free-plan security & performance hardening toolkit, 5-rule Zero-Gap WAF stack, ASN-deduplicated `<10k` IP threat list builder, and live edge verification suite. | [GitHub](https://github.com/adpaolucci/cloudflare-edge-hardening) |
 
 ---
 
