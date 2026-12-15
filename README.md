@@ -2,7 +2,7 @@
 
 **Senior Security & Infrastructure Consultant** — Greater Toronto Area, Ontario, Canada
 
-[Portfolio & Advisory (andrew.paolucci.ca)](https://andrew.paolucci.ca/) • [Paolucci Hub (paolucci.ca)](https://paolucci.ca/) • [GUAP Platform (guap.ca)](https://guap.ca/) • PGP [0xC82DD658FDA61CF1](https://andrew.paolucci.ca/pgp_key.asc)
+[Portfolio & Advisory (andrew.paolucci.ca)](https://andrew.paolucci.ca/) • [Medical AI (medical.paolucci.ca)](https://medical.paolucci.ca/) • [Paolucci Hub (paolucci.ca)](https://paolucci.ca/) • [TitanHold (titanhold.ca)](https://titanhold.ca/) • [GUAP Platform (guap.ca)](https://guap.ca/) • PGP [0xC82DD658FDA61CF1](https://andrew.paolucci.ca/pgp_key.asc)
 
 ---
 
@@ -10,7 +10,7 @@
 
 - **POSIX & Zero-Trust Infrastructure:** Linux/BSD hardening, segmented VPN meshes, high-availability VoIP/telecom, and cloud/edge architecture (AWS & Cloudflare).
 - **Healthcare IT & Ontario PHIPA Readiness:** Threat Risk Assessments, O. Reg. 329/04 ESP readiness, and NIST SP 800-88 sanitization governance.
-- **Forensic, Systems & AI-Tooling Engineering:** Memory-safe Rust binary parsers, read-only Windows/browser/Android DFIR workstations, native Win32 (`winsafe`) & Iced desktop GUIs, and policy-gated stdio Model Context Protocol (MCP) servers.
+- **Forensic, Systems & AI-Tooling Architecture & Development:** Memory-safe Rust binary parsers, read-only Windows/browser/Android DFIR workstations, native Win32 (`winsafe`) & Iced desktop GUIs, and policy-gated stdio Model Context Protocol (MCP) servers.
 
 ---
 
@@ -30,7 +30,7 @@
 
 | Project | Language | Overview | Portal |
 | :--- | :---: | :--- | :--- |
-| [`mail2rust`](https://github.com/TitanHold/mail2rust) | `Rust` | Pure-Rust `[MS-PST]` & email migration suite across MBOX, Thunderbird, Maildir, Apple Mail, Outlook MSG/OLM/PST, IMAP/JMAP, and EML with zero-copy MIME parsing, SHA-256/Merkle auditing, dual GUIs, and a 15-tool stdio MCP server. | [guap.ca/mail2rust](https://guap.ca/mail2rust/) |
+| [`mail2rust`](https://github.com/TitanHold/mail2rust) | `Rust` | Pure-Rust `[MS-PST]` & email migration suite across MBOX, Thunderbird, Maildir, Apple Mail, Outlook MSG/OLM/PST, IMAP/JMAP, and EML with streaming MIME parsing, SHA-256/Merkle auditing, dual GUIs, and a 15-tool stdio MCP server. | [guap.ca/mail2rust](https://guap.ca/mail2rust/) |
 | [`mail2mail`](https://github.com/TitanHold/mail2mail) | `Python` | Universal offline email & mailbox converter across MBOX, EML, PST, MSG, OLM, Maildir, Apple Mail, JMAP, and Takeout archives with RFC compliance, SHA-256 manifests, and an 8-tool policy-gated MCP server. | [guap.ca/mail2mail](https://guap.ca/mail2mail/) |
 | [`chrome2rust`](https://github.com/TitanHold/chrome2rust) | `Rust` | Pure-Rust multi-browser (Chromium, Firefox, Opera, Safari) cache & profile forensic workstation, EXIF/video media carver, dual Win32/Iced GUI, CLI, and 29-tool policy-gated stdio MCP server (27 read-only forensics + 2 opt-in mutating). | [guap.ca/chrome2rust](https://guap.ca/chrome2rust/) |
 | [`robocopy2rust`](https://github.com/TitanHold/robocopy2rust) | `Rust` | Native Win32 (`winsafe`) & cross-platform Iced GUI wrapper, bidirectional `.rcj`/CLI job orchestrator, `/L` dry-run guardrails, offline auditor, and 9-tool stdio MCP server for Microsoft Robocopy. | [guap.ca/robocopy2rust](https://guap.ca/robocopy2rust/) |
@@ -40,6 +40,14 @@
 | [`net2rust`](https://github.com/TitanHold/net2rust) | `Rust` | Credential-free 55-tool network diagnostics & zero-driver NDIS ETW/PCAP packet analysis suite covering sockets, routes, LAN/SMB discovery, offline OSINT, and redacted Wi-Fi/BLE telemetry, with 68 policy-gated MCP endpoints. | [guap.ca/net2rust](https://guap.ca/net2rust/) |
 | [`sys2rust`](https://github.com/TitanHold/sys2rust) | `Rust` | 48-tool systems & binary inspection suite covering processes, handles, SCM/drivers, SMBIOS/ACPI firmware, startup/ShellEx/privacy audits, and pure-Rust PE32/PE32+/.NET analysis, with 70 policy-gated MCP endpoints. | [guap.ca/sys2rust](https://guap.ca/sys2rust/) |
 | [`fs2rust`](https://github.com/TitanHold/fs2rust) | `Rust` | 24-tool storage & structured data suite covering wildcard/regex search, multi-algorithm hashing, NTFS `$UsnJrnl`/ADS/SMART telemetry, and CSV/EXIF/HTML/vCard tools, with 32 policy-gated MCP endpoints. | [guap.ca/fs2rust](https://guap.ca/fs2rust/) |
+
+#### Hardened OS, Post-Quantum OTA & Reference Infrastructure
+
+| Project | Language | Overview | Portal / Repo |
+| :--- | :---: | :--- | :--- |
+| [`TitaniumOS`](https://github.com/TitanHold/TitaniumOS) | `C++` / `Rust` | De-Googled, security-hardened ChromiumOS-based operating system targeting Hyper-V Gen 2 and UEFI x86_64 with a 12-patch hardening series, strict verified boot, hardware TPM2, and Offutt PQC OTA verification. | [titaniumos.org](https://titaniumos.org/) |
+| [`Offutt`](https://github.com/TitanHold/Offutt) | `Rust` | Post-quantum authenticated OTA release catalog and verifier combining Ed25519, ML-DSA-87, and RSA-4096 signatures with SHA-256/SHA-512 payload verification and mandatory freshness timestamps. | [offutt.ca](https://offutt.ca/) |
+| [`file-corpus`](https://github.com/TitanHold/file-corpus) | `Python` | Public clean-room synthetic binary test fixtures and edge datasets verified via SHA-256 manifests for reproducible parser and forensic validation. | [GitHub](https://github.com/TitanHold/file-corpus) |
 
 #### Cloud & Edge Security Tooling
 
