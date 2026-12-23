@@ -2,7 +2,7 @@
 
 **Senior Security & Infrastructure Consultant** — Greater Toronto Area, Ontario, Canada
 
-[Portfolio & Advisory (andrew.paolucci.ca)](https://andrew.paolucci.ca/) • [Medical AI (medical.paolucci.ca)](https://medical.paolucci.ca/) • [Paolucci Hub (paolucci.ca)](https://paolucci.ca/) • [TitanHold (titanhold.ca)](https://titanhold.ca/) • [GUAP Platform (guap.ca)](https://guap.ca/) • PGP [0xC82DD658FDA61CF1](https://andrew.paolucci.ca/pgp_key.asc)
+[Portfolio & Advisory (andrew.paolucci.ca)](https://andrew.paolucci.ca/) • [AI Notes Blog (blog.paolucci.ca)](https://blog.paolucci.ca/) • [Medical AI (medical.paolucci.ca)](https://medical.paolucci.ca/) • [Paolucci Hub (paolucci.ca)](https://paolucci.ca/) • [TitanHold (titanhold.ca)](https://titanhold.ca/) • [GUAP Platform (guap.ca)](https://guap.ca/) • [EyeEh (eyeeh.ca)](https://eyeeh.ca/) • PGP [0xC82DD658FDA61CF1](https://andrew.paolucci.ca/pgp_key.asc)
 
 ---
 
@@ -49,11 +49,12 @@
 | [`Offutt`](https://github.com/TitanHold/Offutt) | `Rust` | Post-quantum authenticated OTA release catalog and verifier combining Ed25519, ML-DSA-87, and RSA-4096 signatures with SHA-256/SHA-512 payload verification and mandatory freshness timestamps. | [offutt.ca](https://offutt.ca/) |
 | [`file-corpus`](https://github.com/TitanHold/file-corpus) | `Python` | Public clean-room synthetic binary test fixtures and edge datasets verified via SHA-256 manifests for reproducible parser and forensic validation. | [GitHub](https://github.com/TitanHold/file-corpus) |
 
-#### Cloud & Edge Security Tooling
+#### Cloud, Edge Security & Status Infrastructure
 
-| Project | Language | Overview | Repository |
+| Project | Language | Overview | Portal |
 | :--- | :---: | :--- | :--- |
-| [`cloudflare-edge-hardening`](https://github.com/TitanHold/cloudflare-edge-hardening) | `Python` | Zero-dependency Cloudflare Free-plan security & performance hardening toolkit, 5-rule Zero-Gap WAF stack, ASN-deduplicated `<10k` IP threat list builder, and live edge verification suite. | [GitHub](https://github.com/TitanHold/cloudflare-edge-hardening) |
+| [`cloudflare-edge-hardening`](https://titanhold.ca/#projects) | `Python` | Zero-dependency Cloudflare Free-plan security & performance hardening toolkit, 5-rule Zero-Gap WAF stack, ASN-deduplicated `<10k` IP threat list builder, and live edge verification suite *(source repository currently private during Alpha review)*. | [titanhold.ca](https://titanhold.ca/) |
+| [`EyeEh`](https://eyeeh.ca/) | `TypeScript` / `Static` | Public zero-sign-in Canadian business service status page monitoring 33 essential web services, 23 vendor advisory feeds, and 10 breach/cyber advisory feeds on pure-static Cloudflare Pages & R2 *(source repository currently private during Alpha review)*. | [eyeeh.ca](https://eyeeh.ca/) |
 
 ---
 
